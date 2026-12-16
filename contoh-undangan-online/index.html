@@ -60,7 +60,7 @@ input,select,textarea{width:100%;padding:13px 15px;border:1px solid #ddd0b8;bord
     <div class="badge">Contoh Undangan Online</div>
     <div class="the">The Wedding Of</div>
     <div class="names">Raka &amp; Sinta</div>
-    <div class="date">Sabtu, 13 Februari 2027</div>
+    <div class="date">Kamis, 24 Desember 2026</div>
     <div class="guest">Kepada Yth. Bapak/Ibu/Saudara/i<b id="guestName">Tamu Undangan</b>di tempat</div>
     <a class="btn" href="#isi">💌 Buka Undangan</a>
   </section>
@@ -86,7 +86,7 @@ input,select,textarea{width:100%;padding:13px 15px;border:1px solid #ddd0b8;bord
 
   <section class="reveal">
     <h2>Save The Date</h2>
-    <p>Sabtu, 13 Februari 2027</p>
+    <p>Kamis, 24 Desember 2026</p>
     <div class="count">
       <div><b id="cdD">0</b><span>Hari</span></div>
       <div><b id="cdH">0</b><span>Jam</span></div>
@@ -96,14 +96,14 @@ input,select,textarea{width:100%;padding:13px 15px;border:1px solid #ddd0b8;bord
 
     <div class="card">
       <h3>Akad Nikah</h3>
-      <p class="big">09.00 WIT – Selesai</p>
-      <p>Gedung Serbaguna Melati<br>Jl. Merdeka No. 88, Tobelo</p>
+      <p class="big">09.00 WIB – Selesai</p>
+      <p>Hotel Mulia Senayan<br>Jl. Asia Afrika Senayan, Jakarta Pusat 10270</p>
     </div>
     <div class="card">
       <h3>Resepsi</h3>
-      <p class="big">11.00 – 14.00 WIT</p>
-      <p>Gedung Serbaguna Melati<br>Jl. Merdeka No. 88, Tobelo</p>
-      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tobelo">📍 Lihat Lokasi</a>
+      <p class="big">11.00 – 14.00 WIB</p>
+      <p>Hotel Mulia Senayan<br>Jl. Asia Afrika Senayan, Jakarta Pusat 10270</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Mulia+Senayan+Jakarta">📍 Lihat Lokasi</a>
     </div>
   </section>
 
@@ -112,7 +112,7 @@ input,select,textarea{width:100%;padding:13px 15px;border:1px solid #ddd0b8;bord
     <div class="story">
       <div><b>2023 — Pertama Bertemu</b><p>Berawal dari sapaan sederhana di sebuah acara kampus, obrolan singkat itu ternyata jadi awal cerita panjang kami.</p></div>
       <div><b>2025 — Lamaran</b><p>Dengan restu kedua orang tua, Raka memberanikan diri melamar Sinta di hadapan keluarga besar.</p></div>
-      <div><b>2027 — Menikah</b><p>Kini kami siap melangkah ke babak baru, dan ingin merayakannya bersama orang-orang tersayang.</p></div>
+      <div><b>2026 — Menikah</b><p>Kini kami siap melangkah ke babak baru, dan ingin merayakannya bersama orang-orang tersayang.</p></div>
     </div>
   </section>
 
@@ -162,7 +162,7 @@ input,select,textarea{width:100%;padding:13px 15px;border:1px solid #ddd0b8;bord
 const q = new URLSearchParams(location.search).get('to');
 if (q) document.getElementById('guestName').textContent = q;
 
-const target = new Date('2027-02-13T09:00:00+09:00').getTime();
+const target = new Date('2026-12-24T09:00:00+07:00').getTime();
 function tick(){
   let diff = Math.max(0, target - Date.now());
   const d = Math.floor(diff/864e5), h = Math.floor(diff/36e5)%24, m = Math.floor(diff/6e4)%60, s = Math.floor(diff/1e3)%60;
